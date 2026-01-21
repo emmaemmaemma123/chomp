@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=BoardPanel
+comment1.params=
+comment1.target=BoardPanel()
+comment2.params=
+comment2.target=int\ numRows()
+comment3.params=
+comment3.target=int\ numCols()
+comment4.params=row\ col
+comment4.target=void\ setMove(int,\ int)
+comment5.params=count
+comment5.target=void\ setDisplayCount(int)
+comment6.params=g
+comment6.target=void\ paintComponent(java.awt.Graphics)
+numComments=7
